@@ -15,7 +15,7 @@ concurrency:
 jobs:
   check:
     name: Node ${{ matrix.node }}
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     strategy:
       fail-fast: false
       matrix:
